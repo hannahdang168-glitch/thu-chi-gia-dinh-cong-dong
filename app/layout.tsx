@@ -10,7 +10,7 @@ const beVietnamPro = Be_Vietnam_Pro({
   display: 'swap',
 });
 export const metadata = {
-  metadataBase: new URL('https://thu-chi-gia-dinh.vercel.app'),
+  metadataBase: new URL('https://thu-chi-gia-dinh-cong-dong.vercel.app'),
   title: 'Thu Chi Gia Đình — Quản lý tài chính gia đình',
   description: 'Cùng nhau vun vén tổ ấm',
   manifest: '/manifest.webmanifest',
@@ -30,13 +30,13 @@ export const metadata = {
     siteName: 'Thu Chi Gia Đình',
     locale: 'vi_VN',
     type: 'website',
-    images: [{ url: '/opengraph-image', width: 1200, height: 630, alt: 'Thu Chi Gia Đình — Cùng nhau vun vén tổ ấm' }],
+    images: [{ url: '/og-thu-chi-gia-dinh.jpg', width: 1200, height: 630, alt: 'Thu Chi Gia Đình — Cùng nhau vun vén tổ ấm' }],
   },
   twitter: {
     card: 'summary_large_image',
     title: 'Thu Chi Gia Đình — Quản lý tài chính gia đình',
     description: 'Cùng nhau vun vén tổ ấm',
-    images: ['/opengraph-image'],
+    images: ['/og-thu-chi-gia-dinh.jpg'],
   },
 };
 export const viewport = { width: 'device-width', initialScale: 1, themeColor: '#5B21B6' };
